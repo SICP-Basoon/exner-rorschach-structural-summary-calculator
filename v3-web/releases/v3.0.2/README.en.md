@@ -26,4 +26,4 @@ Under the same conditions, GPT-6.1 Terra and GPT-6.3 Astra each met the criteria
 
 The comparison targeted specific errors. Some questions resembled those used while revising the assistants. We used some models both to generate answers and to evaluate them. Clinical experts have not verified the accuracy of the answers. Check suggested codes and explanations against the original records. The examiner makes the final decision.
 
-[Open the web app](https://exner.app) · [Model and evaluation record](../../benchmarks/2026-12-24/evidence.md) · [Full version history](../../../CHANGELOG.en.md)
+[Open the web app](https://exner.app) · [Model and evaluation record](../../benchmarks/2026-12-24/README.en.md) · [Full version history](../../../CHANGELOG.en.md)

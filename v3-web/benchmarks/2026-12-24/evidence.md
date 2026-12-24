@@ -1,5 +1,7 @@
 # Exner v3.0.2 · assistant evaluation ledger · 2026-12-23–24
 
+[한국어](./README.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md)
+
 [v3.0.1 release notes](../../releases/v3.0.1/README.en.md) · [v3.0.2 release notes](../../releases/v3.0.2/README.en.md) · [Configuration results in CSV](./comparisons.csv)
 
 The update gives the coding assistant more explicit input checks and the interpretation assistant counts tied to the original rows and cards. On the final set of synthetic questions, the revised **GPT-6 Luna** setup passed **139/150** automated checks, up from **82/150**. It still made serious mistakes in eight answers. Check the proposed codes, rows and counts against the source record. The benchmark gives no reason by itself to recalculate an existing Structural Summary.
