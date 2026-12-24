@@ -46,7 +46,7 @@
                            {
                                "id":  "root-readme",
                                "canonical":  "README.md",
-                               "canonicalSha256":  "0f5322abb884d47c29b618b9714fb5af6cabc659d8f42ebad1165c81f7c2e06b",
+                               "canonicalSha256":  "5f9fdcc2a8769251f8ef8daeb1715ae1f41e0865855cc0dbd61623c4c7452ffc",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "README.en.md",
@@ -58,7 +58,7 @@
                            {
                                "id":  "root-changelog",
                                "canonical":  "CHANGELOG.md",
-                               "canonicalSha256":  "cfde03649e96b8a04b8cebd76f70ed56205f7c393b54b8db1321e72381eae394",
+                               "canonicalSha256":  "847ea731bee5fc699a98f408134c4c66b855ace3b3698e3eac36378fc32a0071",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "CHANGELOG.en.md",
@@ -262,7 +262,7 @@
                            {
                                "id":  "v3.0.2-release-note",
                                "canonical":  "v3-web/releases/v3.0.2/README.md",
-                               "canonicalSha256":  "950742938706865d8fa9baeaa470338e1bd405fa1f0401af9498e8618121a689",
+                               "canonicalSha256":  "4ce4b54788f13e73e020ccf394c0c9e563d66fc7032b8138a1d51dd3c6ab932b",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "v3-web/releases/v3.0.2/README.en.md",

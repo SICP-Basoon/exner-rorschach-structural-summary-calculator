@@ -1,10 +1,10 @@
-# Exner v3.0.2 prerelease · assistant evaluation ledger · 2026-12-23–24
+# Exner v3.0.2 · assistant evaluation ledger · 2026-12-23–24
 
-[Released v3.0.1](../../releases/v3.0.1/README.en.md) · [v3.0.2 preview](../../releases/v3.0.2/README.en.md) · [Configuration results in CSV](./comparisons.csv)
+[v3.0.1 release notes](../../releases/v3.0.1/README.en.md) · [v3.0.2 release notes](../../releases/v3.0.2/README.en.md) · [Configuration results in CSV](./comparisons.csv)
 
-The proposed update gives the coding assistant more explicit input checks and the interpretation assistant counts tied to the original rows and cards. On the final set of synthetic questions, the revised **GPT-6 Luna** setup passed **139/150** automated checks, up from **82/150**. It still made serious mistakes in eight answers. Check the proposed codes, rows and counts against the source record. The benchmark gives no reason by itself to recalculate an existing Structural Summary.
+The update gives the coding assistant more explicit input checks and the interpretation assistant counts tied to the original rows and cards. On the final set of synthetic questions, the revised **GPT-6 Luna** setup passed **139/150** automated checks, up from **82/150**. It still made serious mistakes in eight answers. Check the proposed codes, rows and counts against the source record. The benchmark gives no reason by itself to recalculate an existing Structural Summary.
 
-The September configuration used by v3.0.1 and the v3.0.2 candidate both request **GPT-6 Luna, medium reasoning, Standard processing**. The candidate uses the revised instructions and case representation called v12 below. These internal version numbers mark changes to the assistant inputs, separate from app releases and model versions. The candidate specifies one model for both assistants and conversation summaries. It leaves Decisions off. GPT-6.1 Terra with medium reasoning is deferred for consideration alongside a future model selector. This prerelease record describes the proposed configuration, with v3.0.1 still the released version.
+Both v3.0.1 and v3.0.2 use **GPT-6 Luna, medium reasoning, Standard processing**. In v3.0.2, the two assistants and conversation summaries use this single model without a separate Decisions call. The revised instructions and case representation used by the assistants are called v12 below. These internal version numbers identify changes to the inputs, separate from app releases and model versions. GPT-6.1 Terra with medium reasoning was evaluated but is not available in this release.
 
 ## Final comparison on 50 new questions
 
@@ -60,7 +60,7 @@ The [CSV](./comparisons.csv) contains 275 overall rows and 415 breakdowns. Filte
 
 - For the final comparison filter to study 7, phase `cross`. The `base` and `bridge` settings in this phase are GPT-6 Luna v1 and v12. Other phases used different instructions even when a setting name recurs. Phase `final` in study 7 still used v11. The three `exact` generations are counted alongside the original `gap` runs in the CSV. The corrected summary below uses the replacements.
 - The study 2 `paired` comparison uses the primary topic as its baseline. Study 5C uses the reviewed scores. Study 6 counts reused v1 and v5 answers only once, under `first`. The regraded scores appear in the text. Study 6 `rule` uses v9 as its control. Study 7 uses the lower middle observation for medians. Studies 5 and the first three phases of study 6 use the upper middle observation. Later study 6 phases average the middle pair.
-- We rebuilt the v12 instructions and model inputs for all 50 final questions with the proposed release setting. They matched those used for all 150 GPT-6 Luna v12 answers. The baseline refers to the previously released code. Selecting the old instructions in the revised code reproduced all 50 baseline instructions but only 45 of the 50 input payloads. Reverting the instructions alone would not reproduce the historical comparison.
+- We rebuilt the v12 instructions and model inputs for all 50 final questions with the v3.0.2 release setting. They matched those used for all 150 GPT-6 Luna v12 answers. The baseline refers to the previously released code. Selecting the old instructions in the revised code reproduced all 50 baseline instructions but only 45 of the 50 input payloads. Reverting the instructions alone would not reproduce the historical comparison.
 
 ## 1. Initial settings and evidence
 
@@ -240,7 +240,7 @@ All four settings used GPT-6 Luna medium. We reused the same 400 questions after
 | Also Decisions | 364 → 365 | 167 | 198 | 3 | 8.4226 | 2575 / 5577 |
 | Also Decisions, repeated | 358 → 359 | 167 | 192 | 6 | 8.3974 | 2495 / 5387 |
 
-The calculation configuration still gave an incorrect account of the relationship between WS and W in one answer despite getting the requested counts right. The effect of intermediate values alone was not isolated. Serious interpretation flags in the two Decisions runs rose from one to five. These results did not justify adding an extra classifier to the prerelease.
+The calculation configuration still gave an incorrect account of the relationship between WS and W in one answer despite getting the requested counts right. The effect of intermediate values alone was not isolated. Serious interpretation flags in the two Decisions runs rose from one to five. These results did not justify adding an extra classifier to v3.0.2.
 
 ## 6. Row checks and newly written question types
 

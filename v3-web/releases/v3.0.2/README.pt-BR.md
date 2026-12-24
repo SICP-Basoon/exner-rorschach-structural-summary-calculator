@@ -2,13 +2,11 @@
 
 [한국어](./README.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md)
 
-**Situação da atualização** · Este documento descreve as correções que preparamos em 2026-12-24. Elas ainda não foram aplicadas ao [aplicativo web](https://exner.app).
-
 ## O que conferir nos registros anteriores
 
 Se você alterasse ou limpasse a tabela durante o cálculo do Sumário Estrutural, os resultados da tabela anterior poderiam aparecer mais tarde. Se você anotou os resultados em separado nessa situação, compare a tabela com o registro original de respostas. Depois de concluir o preenchimento, recalcule o Sumário Estrutural. Na versão corrigida, o aplicativo não exibe os resultados anteriores se você alterar os dados ou cancelar o cálculo. Continua sendo possível desfazer a limpeza da tabela.
 
-Se uma resposta salva com um único determinante foi contabilizada como mistura por causa de um campo em branco, recalcule o protocolo na versão corrigida. Se o único determinante for `F`, a resposta conta como forma pura.
+Se uma resposta salva com um único determinante foi contabilizada como mistura porque outro campo de determinantes estava em branco, recalcule o protocolo na versão corrigida. Se o único determinante for `F`, a resposta conta como forma pura.
 
 Ao abrir uma tabela salva, a versão corrigida também verifica se há códigos incompatíveis. Por exemplo, uma mesma resposta pode incluir um determinante de reflexo (`Fr` ou `rF`) e o código de par `(2)`. Outro exemplo é o uso de `ZW`, reservado a respostas globais, com uma localização diferente de `W` ou `WS`. Confira as linhas afetadas com base na resposta original e no registro do inquérito. Corrija apenas o necessário e recalcule o Sumário Estrutural. As fórmulas permanecem as mesmas. Se os seus registros não se enquadram nessas situações, não é preciso recalcular todos eles.
 
@@ -28,4 +26,4 @@ Nas mesmas condições, o GPT-6.1 Terra e o GPT-6.3 Astra atenderam aos critéri
 
 A comparação se concentrou em erros específicos. Incluímos perguntas semelhantes às que usamos durante a revisão dos assistentes. Usamos alguns modelos tanto para gerar as respostas quanto para avaliá-las. A exatidão das respostas não foi verificada por especialistas em psicologia clínica. Cabe ao examinador conferir os códigos e as explicações com base no material original e tomar a decisão final.
 
-[Registro do modelo e da avaliação](../../benchmarks/2026-12-24/evidence.md) · [Histórico completo de versões](../../../CHANGELOG.pt-BR.md)
+[Abrir o aplicativo web](https://exner.app) · [Registro do modelo e da avaliação](../../benchmarks/2026-12-24/evidence.md) · [Histórico completo de versões](../../../CHANGELOG.pt-BR.md)

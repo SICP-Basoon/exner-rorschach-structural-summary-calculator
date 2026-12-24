@@ -2,13 +2,11 @@
 
 [한국어](./README.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md)
 
-**Estado de la actualización** · Este documento describe las correcciones que preparamos el 2026-12-24. Aún no se han aplicado a la [aplicación web](https://exner.app).
-
 ## Qué revisar en los registros anteriores
 
 Si modificaba o borraba el contenido de la tabla durante el cálculo del Sumario Estructural, los resultados de la tabla anterior podían aparecer más tarde. Si en esas circunstancias anotó los resultados por separado, compare la tabla con el registro original de respuestas. Una vez que termine de ingresar los datos, vuelva a calcular el Sumario Estructural. En la versión corregida, si modifica los datos o cancela el cálculo, la aplicación no muestra los resultados anteriores. Podrá seguir deshaciendo el borrado de la tabla.
 
-Si una respuesta guardada con un solo determinante se contó como mezcla por haber otra casilla vacía, vuelva a calcular el protocolo en la versión corregida. Si el único determinante es `F`, la respuesta cuenta como forma pura.
+Si una respuesta guardada con un solo determinante se contó como mezcla porque otra casilla de determinantes estaba vacía, vuelva a calcular el protocolo en la versión corregida. Si el único determinante es `F`, la respuesta cuenta como forma pura.
 
 La versión corregida también comprueba si hay códigos incompatibles al abrir una tabla guardada. Por ejemplo, una misma respuesta puede incluir un determinante de reflejo (`Fr` o `rF`) junto con el código de par `(2)`. Otro ejemplo es el uso de `ZW`, reservado para respuestas globales, con una localización distinta de `W` o `WS`. Revise las filas afectadas a la luz de la respuesta original y del registro de la fase de encuesta. Corrija solo lo necesario y vuelva a calcular el Sumario Estructural. Las fórmulas no han cambiado. Si ninguna de estas situaciones se aplica a sus registros, no necesita volver a calcularlos todos.
 
@@ -28,4 +26,4 @@ En las mismas condiciones, GPT-6.1 Terra y GPT-6.3 Astra cumplieron los criterio
 
 La comparación se centró en errores específicos. Incluimos preguntas similares a las que usamos al revisar los asistentes. Utilizamos algunos modelos tanto para generar respuestas como para evaluarlas. La exactitud de estas respuestas no ha sido verificada por especialistas en psicología clínica. Corresponde al examinador contrastar los códigos y las explicaciones con el material original y tomar la decisión final.
 
-[Registro del modelo y de la evaluación](../../benchmarks/2026-12-24/evidence.md) · [Historial completo de versiones](../../../CHANGELOG.es.md)
+[Abrir la aplicación web](https://exner.app) · [Registro del modelo y de la evaluación](../../benchmarks/2026-12-24/evidence.md) · [Historial completo de versiones](../../../CHANGELOG.es.md)

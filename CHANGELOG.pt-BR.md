@@ -6,10 +6,9 @@ Este documento apresenta as versões públicas de `exner-rorschach-structural-su
 
 ## [v3] Lançamentos do aplicativo web pago
 
-[Prévia das correções · v3.0.2](./v3-web/releases/v3.0.2/README.pt-BR.md) — 2026-12-24 · Ainda não disponível.
-
 | Data | Versão | Tipo | Notas | Serviço |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | v3.0.2 | correção de erros | [Notas da versão](./v3-web/releases/v3.0.2/README.pt-BR.md) · [Avaliação da IA e suas limitações](./v3-web/benchmarks/2026-12-24/evidence.md) | [exner.app](https://exner.app) |
 | 2026-09-27 | v3.0.1 | correção de erros | [Notas retrospectivas publicadas em 2026-12-24](./v3-web/releases/v3.0.1/README.pt-BR.md) | [exner.app](https://exner.app) |
 | 2026-09-24 | v3.0.0 | versão principal | [notas](./v3-web/releases/v3.0.0/README.pt-BR.md) · [comparação de modelos](./v3-web/benchmarks/2026-09-23/) · [evidências da configuração](./v3-web/benchmarks/2026-09-24/) | [exner.app](https://exner.app) |
 
