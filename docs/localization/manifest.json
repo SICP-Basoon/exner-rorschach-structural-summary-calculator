@@ -46,7 +46,7 @@
                            {
                                "id":  "root-readme",
                                "canonical":  "README.md",
-                               "canonicalSha256":  "df2ca06f9cd6e5eb63a220d26024be2c8853c1d4e000ca7db2c4c47bef8d2141",
+                               "canonicalSha256":  "0f5322abb884d47c29b618b9714fb5af6cabc659d8f42ebad1165c81f7c2e06b",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "README.en.md",
