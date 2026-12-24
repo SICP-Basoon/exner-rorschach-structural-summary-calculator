@@ -10,7 +10,7 @@ Este documento presenta las versiones públicas de `exner-rorschach-structural-s
 
 | Fecha | Versión | Tipo | Notas | Servicio |
 | --- | --- | --- | --- | --- |
-| 2026-09-27 | v3.0.1 | corrección de errores | [Notas de la versión](./v3-web/releases/v3.0.1/README.es.md) | [exner.app](https://exner.app) |
+| 2026-09-27 | v3.0.1 | corrección de errores | [Notas retrospectivas publicadas el 2026-12-24](./v3-web/releases/v3.0.1/README.es.md) | [exner.app](https://exner.app) |
 | 2026-09-24 | v3.0.0 | versión mayor | [notas](./v3-web/releases/v3.0.0/README.es.md) · [comparación de modelos](./v3-web/benchmarks/2026-09-23/) · [pruebas de configuración](./v3-web/benchmarks/2026-09-24/) | [exner.app](https://exner.app) |
 
 ## [v2] Historial de versiones de la versión 2

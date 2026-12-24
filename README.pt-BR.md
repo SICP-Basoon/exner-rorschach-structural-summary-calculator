@@ -15,6 +15,6 @@ No celular, você pode escolher em qual resposta o assistente de codificação d
 
 O aplicativo ainda mostra o número da versão anterior. Estas notas reúnem as mudanças em vigor em 2026-09-27.
 
-[Aplicativo web](https://exner.app) · Mensal **US$3.99** · Anual **US$35.88**
+[Aplicativo web](https://exner.app) · Assinatura dos assistentes de IA · Mensal **US$3.99** · Anual **US$35.88**
 
 [Notas da versão](./v3-web/releases/v3.0.1/README.pt-BR.md) · [Avaliação do modelo no lançamento](./v3-web/benchmarks/2026-09-24/) · [Histórico de versões](./CHANGELOG.pt-BR.md) · [Licenças](./LICENSES.md)

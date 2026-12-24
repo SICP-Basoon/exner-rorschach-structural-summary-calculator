@@ -11,10 +11,10 @@ Exner helps review Rorschach Comprehensive System coding and Structural Summarie
 
 ## Latest published notes v3.0.1
 
-On a phone, you can choose which response the coding assistant should focus on. If you delete your account and sign up again with the same Google account, you keep your unused trial allowance. The Structural Summary calculator and reference documents are free without signing in. Both AI assistants use GPT-6 Luna.
+On a phone, you can choose which response the coding helper should focus on. If you delete your account and sign up again with the same Google account, you keep your unused trial allowance. The Structural Summary calculator and reference documents are free without signing in. Both AI assistants use GPT-6 Luna.
 
 The app still shows its previous version number. These notes cover changes in place as of 2026-09-27.
 
-[Web app](https://exner.app) · Monthly **US$3.99** · Annual **US$35.88**
+[Web app](https://exner.app) · AI assistant subscription · Monthly **US$3.99** · Annual **US$35.88**
 
 [Release notes](./v3-web/releases/v3.0.1/README.en.md) · [Model evaluation at launch](./v3-web/benchmarks/2026-09-24/) · [Version history](./CHANGELOG.en.md) · [Licenses](./LICENSES.md)

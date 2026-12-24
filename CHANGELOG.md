@@ -10,7 +10,7 @@
 
 | Date | Version | Type | Release note | Service |
 | --- | --- | --- | --- | --- |
-| 2026-09-27 | v3.0.1 | 버그 패치 | [릴리즈 노트](./v3-web/releases/v3.0.1/README.md) | [exner.app](https://exner.app) |
+| 2026-09-27 | v3.0.1 | 버그 패치 | [2026-12-24에 소급 작성한 릴리즈 노트](./v3-web/releases/v3.0.1/README.md) | [exner.app](https://exner.app) |
 | 2026-09-24 | v3.0.0 | 메이저 패치 | [릴리즈 노트](./v3-web/releases/v3.0.0/) · [모델 비교](./v3-web/benchmarks/2026-09-23/) · [출시 설정 검증](./v3-web/benchmarks/2026-09-24/) | [exner.app](https://exner.app) |
 
 ## [v2] 버전 2 릴리즈 기록
