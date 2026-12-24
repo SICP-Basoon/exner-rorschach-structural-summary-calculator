@@ -9,10 +9,12 @@ Exner helps review Rorschach Comprehensive System coding and Structural Summarie
 - **v1 · Google Apps Script** — Began as a Structural Summary calculation aid. [v1 release notes and source archive](./v1-gas/README.en.md)
 - **v2 · Next.js** — Moved to a free web app and added optional AI features using your own API key. [Free v2 web app](https://exner.yesucan.co.kr) · [v2 release notes and source archive](./v2-nextjs/README.en.md)
 
-## Latest release: v3.0.0
+## Latest published notes v3.0.1
 
-In v2, users connected their own OpenAI API keys to the coding and interpretation assistants. In v3, the service provides the AI usage allowance, with Google accounts, saved conversations, and monthly and annual subscriptions. The Structural Summary calculator and reference documents remain free without an account. Both assistants use **GPT-6 Luna**. The app screens and reference materials are available in Korean, English, Japanese, Spanish, and Brazilian Portuguese. The Structural Summary formulas have not changed, so this release alone does not require recalculating existing records.
+On a phone, you can choose which response the coding assistant should focus on. If you delete your account and sign up again with the same Google account, you keep your unused trial allowance. The Structural Summary calculator and reference documents are free without signing in. Both AI assistants use GPT-6 Luna.
 
-[Use the web app](https://exner.app) · Subscriptions cost **US$3.99 per month** or **US$42.99 per year**. AI suggestions are supporting information; the examiner makes the final judgment from the original response and inquiry record.
+The app still shows its previous version number. These notes cover changes in place as of 2026-09-27.
 
-The [v3.0.0 release notes](./v3-web/releases/v3.0.0/README.en.md) cover features and limitations. The [model comparison](./v3-web/benchmarks/2026-09-23/) and [follow-up evaluation](./v3-web/benchmarks/2026-09-24/) report methods, results, and costs. You can also browse the [full release history](./CHANGELOG.en.md). The complete v3 production source has not yet been published; see the [license guide](./LICENSES.md) for the rights and scope of published material.
+[Web app](https://exner.app) · Monthly **US$3.99** · Annual **US$35.88**
+
+[Release notes](./v3-web/releases/v3.0.1/README.en.md) · [Model evaluation at launch](./v3-web/benchmarks/2026-09-24/) · [Version history](./CHANGELOG.en.md) · [Licenses](./LICENSES.md)
