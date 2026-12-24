@@ -15,6 +15,6 @@ En el móvil se puede elegir en qué respuesta debe centrarse el asistente de co
 
 La aplicación aún muestra el número de versión anterior. Estas notas recogen los cambios vigentes al 2026-09-27.
 
-[Aplicación web](https://exner.app) · Mensual **US$3.99** · Anual **US$35.88**
+[Aplicación web](https://exner.app) · Suscripción a los asistentes de IA · Mensual **US$3.99** · Anual **US$35.88**
 
 [Notas de la versión](./v3-web/releases/v3.0.1/README.es.md) · [Evaluación del modelo en el lanzamiento](./v3-web/benchmarks/2026-09-24/) · [Historial de versiones](./CHANGELOG.es.md) · [Licencias](./LICENSES.md)
