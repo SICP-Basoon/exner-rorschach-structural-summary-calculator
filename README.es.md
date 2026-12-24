@@ -13,7 +13,7 @@ Exner ayuda a revisar la codificación y el Sumario Estructural del Sistema Comp
 
 En el móvil se puede elegir en qué respuesta debe centrarse el asistente de codificación. Si elimina su cuenta y vuelve a registrarse con la misma cuenta de Google, conserva el saldo de la prueba gratuita. La calculadora del Sumario Estructural y los documentos de referencia son gratuitos y no requieren iniciar sesión. Ambos asistentes utilizan GPT-6 Luna.
 
-La aplicación aún muestra el número de versión anterior. Estas notas recogen los cambios vigentes al 2026-09-27.
+Estas notas recogen los cambios vigentes al 2026-09-27.
 
 [Aplicación web](https://exner.app) · Suscripción a los asistentes de IA · Mensual **US$3.99** · Anual **US$35.88**
 
