@@ -262,7 +262,7 @@
                            {
                                "id":  "v3.0.2-release-note",
                                "canonical":  "v3-web/releases/v3.0.2/README.md",
-                               "canonicalSha256":  "3fca452c08d899e25d9886c0fff92b6f0059194f9b73201404e748e35bb2076e",
+                               "canonicalSha256":  "950742938706865d8fa9baeaa470338e1bd405fa1f0401af9498e8618121a689",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "v3-web/releases/v3.0.2/README.en.md",

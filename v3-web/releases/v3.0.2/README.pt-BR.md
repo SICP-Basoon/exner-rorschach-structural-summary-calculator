@@ -18,8 +18,14 @@ Ao abrir uma tabela salva, a versão corrigida também verifica se há códigos 
 - Quando há várias respostas à mesma prancha, o assistente de interpretação distingue o número de respostas do número de pranchas. Se a idade da pessoa avaliada for desconhecida ou se ela tiver menos de 15 anos, os dados enviados ao assistente incluem apenas o número de critérios atendidos do `S-CON`, sem classificação do resultado.
 - Se a resposta vier em branco ou o modelo se recusar a responder, o saldo de uso permanece intacto.
 
-Os dois assistentes continuam usando o **GPT-6 Luna** para responder. Cabe ao examinador conferir os códigos e as explicações sugeridos pela IA com base no material original e tomar a decisão final.
+Os dois assistentes continuam usando o **GPT-6 Luna**. Não é preciso escolher um modelo. O assistente de codificação confere a linha preenchida ao explicar por que certos códigos são incompatíveis. Orientamos o assistente de interpretação a explicar a origem de cada valor quando a pergunta indica um número de critérios atendidos do `S-CON` diferente do calculado pelo aplicativo.
 
-Em uma avaliação automática com perguntas simuladas, a versão corrigida atendeu aos critérios com mais frequência. Em um caso, o assistente acertou a contagem, mas atribuiu uma resposta à prancha errada. Especialistas em psicologia clínica não verificaram a exatidão dessas respostas.
+Na comparação final, usamos um total de 50 perguntas simuladas em cinco idiomas e fizemos cada pergunta 3 vezes por configuração. Das 150 respostas de cada configuração, 82 atenderam aos critérios da avaliação automática antes das mudanças e 139 depois.
+
+O número total de respostas com erros graves caiu de 10 para 8. Na interpretação, caiu de 9 para 2, mas na codificação subiu de 1 para 6. Mesmo após as mudanças, algumas respostas ainda aceitavam códigos incompatíveis ou indicavam um número incorreto de pranchas em que aparecia determinado código.
+
+Nas mesmas condições, o GPT-6.1 Terra e o GPT-6.3 Astra atenderam aos critérios em todas as 150 respostas de cada modelo. Nenhum dos dois está disponível nesta versão.
+
+A comparação se concentrou em erros específicos. Incluímos perguntas semelhantes às que usamos durante a revisão dos assistentes. Usamos alguns modelos tanto para gerar as respostas quanto para avaliá-las. A exatidão das respostas não foi verificada por especialistas em psicologia clínica. Cabe ao examinador conferir os códigos e as explicações com base no material original e tomar a decisão final.
 
 [Registro do modelo e da avaliação](../../benchmarks/2026-12-24/evidence.md) · [Histórico completo de versões](../../../CHANGELOG.pt-BR.md)

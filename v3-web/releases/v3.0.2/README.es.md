@@ -18,8 +18,14 @@ La versión corregida también comprueba si hay códigos incompatibles al abrir 
 - Cuando hay varias respuestas a una misma lámina, el asistente de interpretación distingue el número de respuestas del número de láminas. Si se desconoce la edad de la persona evaluada o si es menor de 15 años, los datos enviados al asistente solo incluyen el número de criterios de `S-CON` que se cumplen, sin clasificar el resultado.
 - Si la respuesta está vacía o el modelo se niega a responder, no se descuenta nada del saldo de uso.
 
-Ambos asistentes siguen utilizando **GPT-6 Luna** para responder. Corresponde al examinador contrastar los códigos y las explicaciones que propone la IA con el material original y tomar la decisión final.
+Ambos asistentes siguen usando **GPT-6 Luna**. No hace falta elegir un modelo. Al explicar por qué ciertos códigos son incompatibles, el asistente de codificación revisa los datos de la fila correspondiente. Si el recuento de criterios cumplidos de `S-CON` que figura en la pregunta difiere del recuento de la aplicación, el asistente de interpretación debe explicar de dónde procede cada cifra.
 
-En una evaluación automática con preguntas simuladas, la versión corregida cumplió los criterios con mayor frecuencia. En un caso, el asistente contó bien las respuestas, pero atribuyó una de ellas a una lámina equivocada. La exactitud de estas respuestas no ha sido verificada por especialistas en psicología clínica.
+En la comparación final, usamos un total de 50 preguntas simuladas en cinco idiomas y planteamos cada una 3 veces por configuración. De las 150 respuestas por configuración, 82 cumplieron los criterios de evaluación automática antes de los cambios y 139 después.
+
+El número total de respuestas con errores graves bajó de 10 a 8. En interpretación bajó de 9 a 2, pero en codificación subió de 1 a 6. Incluso después de los cambios hubo respuestas que admitían códigos incompatibles o indicaban un número incorrecto de láminas en las que aparecía un código determinado.
+
+En las mismas condiciones, GPT-6.1 Terra y GPT-6.3 Astra cumplieron los criterios en las 150 respuestas de cada modelo. Ninguno de los dos está disponible en esta versión.
+
+La comparación se centró en errores específicos. Incluimos preguntas similares a las que usamos al revisar los asistentes. Utilizamos algunos modelos tanto para generar respuestas como para evaluarlas. La exactitud de estas respuestas no ha sido verificada por especialistas en psicología clínica. Corresponde al examinador contrastar los códigos y las explicaciones con el material original y tomar la decisión final.
 
 [Registro del modelo y de la evaluación](../../benchmarks/2026-12-24/evidence.md) · [Historial completo de versiones](../../../CHANGELOG.es.md)
