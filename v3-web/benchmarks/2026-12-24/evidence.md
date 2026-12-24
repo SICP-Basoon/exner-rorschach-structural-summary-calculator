@@ -6,6 +6,36 @@ The update gives the coding assistant more explicit input checks and the interpr
 
 Both v3.0.1 and v3.0.2 use **GPT-6 Luna, medium reasoning, Standard processing**. In v3.0.2, the two assistants and conversation summaries use this single model without a separate Decisions call. The revised instructions and case representation used by the assistants are called v12 below. These internal version numbers identify changes to the inputs, separate from app releases and model versions. GPT-6.1 Terra with medium reasoning was evaluated but is not available in this release.
 
+## 개발 실험 API 비용 · API costs for development and testing
+
+2026년 9월부터 12월 24일까지 보관한 기록에서 **v3 유료 웹앱 개발과 검증에 쓴 OpenAI API 비용은 약 382.20달러**로 계산했습니다. 유료 웹앱을 비교 기준으로 정하기 전 두 도우미의 탐색 실험까지 더하면 **약 383.60달러**입니다. 두 금액 모두 기록된 사용량에 당시 단가를 적용한 추정치입니다. 크레딧 차감액과 실제 청구액은 확인하지 못했습니다.
+
+12월의 일곱 실험에서 합성 답변 37,963개를 만들었습니다. 생성, 자료 검색, 분류, 자동 채점 등 확인한 비용은 **368.404971달러**입니다. 검색과 채점에도 API를 쓰므로 답변 수와 API 호출 수는 다릅니다. 12월에 사용량을 확인하지 못한 API 요청 12건은 합계에서 제외했습니다. 출시 후 두 도우미 확인 비용 0.002393달러는 별도로 더했습니다.
+
+[실험별 비용과 집계 범위 내려받기 · CSV](./api-costs.csv) · [12월 일곱 단계의 비교](#what-the-totals-include)
+
+The retained records support an estimated **USD 382.20** for OpenAI API use in paid web app development and verification. Earlier exploration of the two assistants brings the broader estimate to **USD 383.60**. Both figures use recorded usage and rates at the time. Invoices, credit deductions and net payments were unavailable.
+
+| Period in 2026, Korea time | What the records cover | Estimated OpenAI cost in USD |
+| --- | --- | ---: |
+| September 13–24 | Early pilots, interrupted and completed browser tests, model comparisons, retrieval, deployment checks | 10.838103910 |
+| October 27–28 | 150 closed runs, one interrupted run and a separate Decisions usage check | 2.955950840 |
+| November 4 | One direct GPT-6 Luna connection check | 0.000003600 |
+| December 23–24 | Seven evaluation studies including recorded research overhead | 368.404971000 |
+| December 24 | Post-release check, coding 0.000939 and interpretation 0.001454 | 0.002393000 |
+| **Paid web app subtotal** | **Sum of rows marked `v3` in the [cost CSV](./api-costs.csv)** | **382.201422350** |
+| Earlier October exploration | 28 runs before the paid web app became the fixed baseline | 1.395313520 |
+| **Including exploratory work** | **Sum of `v3` and `exploratory` rows** | **383.596735870** |
+
+The extra digits let readers reproduce the sums of recorded amounts. Some source totals were already rounded. The cost of running the experiments includes comparisons that did not ship. For estimates per 100 answers, use the [configuration comparison](./comparisons.csv). Multiplying those rates by the number of answers would miss grading calls and count some shared requests more than once.
+
+### How to reconcile the figures
+
+- **September.** The [three-model comparison](../2026-09-23/results.json) cost USD 5.988357 across 870 calls. Rescoring reused the same answers. A separate movement-code comparison cost USD 0.135558. The [hybrid pilot](../2026-09-23/results-hybrid-pilot.json), 40 additional low-reasoning calls using saved Jev decisions, and [holdout](../2026-09-23/results-hybrid-holdout.json) contributed USD 0.351681125, 0.337948125 and 0.529538660 in GPT usage. The [26-run inventory](../2026-09-24/luna-cost-inventory.json) contributed USD 2.369002. The CSV also lists the earlier trials and connection checks. The USD 0.014599 entry for an interrupted request includes the embedding and replaces its reservation. For three other interrupted generations the records contain internal allowances of USD 0.013728, 0.013728 and 0.088180. Only their measured embeddings enter the subtotal.
+- **October.** Five Decisions and GPT-6.1 Terra comparisons, two standalone comparisons and 143 GPT-6 Luna experiments accounted for 4,490 attempts. Their closed-run totals were USD 2.936340005. In the interrupted run, 16 generations, five classifications and five searches added USD 0.019569535. Retrieval and classification costs repeated on answer rows count once. A separate Decisions check used 413 input tokens. One failed classification and the interrupted run’s last generation had no confirmed usage. The earlier exploratory set also had a failed request. Copies of run summaries and hypothetical routing scenarios contribute no additional cost.
+- **November and December.** The November check used 11 input and five output tokens. The December studies count generated answers, including repeated trials. The 275 overall rows of the [comparison CSV](./comparisons.csv) sum to 37,963 answers. The remaining 415 rows break down the same results. Five search attempts, five grading attempts and two GPT-6.1 Terra requests lack usage receipts. The two post-release answers were checked against their original usage records and counted once.
+- **Other estimates and gaps.** Rows marked `excluded` stay outside both sums. Seven September embeddings without stored costs were estimated later at USD 0.000039. An early 42-case Decisions screen has only an upper estimate. A separate prototype was outside the two assistants’ scope. Promotional Jev gateway billing was recorded as zero for the reported trials. [The September study](../2026-09-23/README.en.md) distinguishes hypothetical direct rates and unconfirmed failures. The September Claude CLI inventory and 19 recorded December Claude Fable 5.2 reviews show list-price equivalents of USD 117.300407 and USD 35.1870718 respectively. These figures do not establish additional charges. Separate subscriptions, unpriced activity, hosting and payment fees are outside the OpenAI totals. No complete account export was available to rule out every gap or duplicate across archives.
+
 ## Final comparison on 50 new questions
 
 Each of five languages contributed five coding questions and five interpretation questions. All four configurations answered each question three times at medium reasoning. We checked the interpretation sheets against the app calculator and coding cases against its row checks. Some questions supplied hypothetical inputs directly, including combinations the editor can restrict. Some included 12 earlier messages. The questions and sheets were new, but some rules resembled ones used during development.

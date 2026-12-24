@@ -8,8 +8,6 @@ Ao selecionar várias respostas no celular para fazer uma pergunta ao assistente
 
 ## Assinatura e teste gratuito
 
-O preço da assinatura anual caiu de US$42.99 para **US$35.88**, o equivalente a US$2.99 por mês. A assinatura mensal continua custando US$3.99.
-
 Se você excluir sua conta do Exner e se cadastrar novamente com a mesma conta do Google, poderá continuar usando o saldo que restava do teste gratuito do assistente de codificação. A assinatura paga e o saldo mensal de uso dos assinantes não serão restabelecidos.
 
 ## Navegação e login

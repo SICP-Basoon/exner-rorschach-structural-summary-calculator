@@ -8,8 +8,6 @@ Al seleccionar varias respuestas en el teléfono para consultar al asistente de 
 
 ## Suscripción y prueba gratuita
 
-El precio de la suscripción anual bajó de US$42.99 a **US$35.88**, lo que equivale a US$2.99 al mes. La suscripción mensual se mantiene en US$3.99.
-
 Si elimina su cuenta de Exner y vuelve a registrarse con la misma cuenta de Google, podrá seguir usando el saldo que le quedaba de la prueba gratuita del asistente de codificación. No se restablecerán la suscripción de pago ni el saldo mensual de uso de los suscriptores.
 
 ## Navegación e inicio de sesión
