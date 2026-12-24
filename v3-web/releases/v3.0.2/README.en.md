@@ -2,13 +2,11 @@
 
 [한국어](./README.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md)
 
-**Availability** · This note describes the fixes prepared on 2026-12-24. They are not yet available in the [web app](https://exner.app).
-
 ## What to check in existing protocols
 
 If you edited or reset the scoring sheet while the app was calculating the Structural Summary, results from the previous version of the sheet could appear afterward. If you copied those results elsewhere, compare the entries on the sheet with the original response record. Finish entering the data, then recalculate. With this fix, the app no longer displays the earlier results if you change the entries or cancel the calculation. You can still undo a reset.
 
-If a saved response with only one determinant was counted as a blend because another field was empty, recalculate the protocol in the corrected version. A response coded only `F` counts as pure form.
+If a saved response with only one determinant was counted as a blend because another determinant field was empty, recalculate the protocol in the corrected version. A response coded only `F` counts as pure form.
 
 The app also checks for incompatible codes when you open a saved sheet. For example, a response may have both a reflection determinant (`Fr` or `rF`) and the pair code `(2)`. Another example is `ZW`, which applies only to whole-blot responses, entered for a location other than `W` or `WS`. Check the affected rows against the verbatim responses and the Inquiry record, correct only what needs changing, then recalculate. The formulas are unchanged. You do not need to recalculate unaffected protocols.
 
@@ -28,4 +26,4 @@ Under the same conditions, GPT-6.1 Terra and GPT-6.3 Astra each met the criteria
 
 The comparison targeted specific errors. Some questions resembled those used while revising the assistants. We used some models both to generate answers and to evaluate them. Clinical experts have not verified the accuracy of the answers. Check suggested codes and explanations against the original records. The examiner makes the final decision.
 
-[Model and evaluation record](../../benchmarks/2026-12-24/evidence.md) · [Full version history](../../../CHANGELOG.en.md)
+[Open the web app](https://exner.app) · [Model and evaluation record](../../benchmarks/2026-12-24/evidence.md) · [Full version history](../../../CHANGELOG.en.md)

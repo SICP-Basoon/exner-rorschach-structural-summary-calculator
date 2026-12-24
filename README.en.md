@@ -9,12 +9,12 @@ Exner helps review Rorschach Comprehensive System coding and Structural Summarie
 - **v1 · Google Apps Script** — Began as a Structural Summary calculation aid. [v1 release notes and source archive](./v1-gas/README.en.md)
 - **v2 · Next.js** — Moved to a free web app and added optional AI features using your own API key. [Free v2 web app](https://exner.yesucan.co.kr) · [v2 release notes and source archive](./v2-nextjs/README.en.md)
 
-## Latest published notes v3.0.1
+## Latest release v3.0.2 · 2026-12-24
 
-On a phone, you can choose which response the coding helper should focus on. If you delete your account and sign up again with the same Google account, you keep your unused trial allowance. The Structural Summary calculator and reference documents are free without signing in. Both AI assistants use GPT-6 Luna.
+If you edit or reset the scoring sheet while the app calculates the Structural Summary, the old results no longer appear afterward. We also fixed an error that caused the app to count a response with a single determinant as a blend when another determinant field was blank on the saved sheet. The release notes explain when to recalculate an existing protocol.
 
-These notes cover changes in place as of 2026-09-27.
+You can use the Structural Summary calculator and read the reference documents for free without signing in. Both AI assistants use GPT-6 Luna. If you ask a general question after starting a new sheet, the coding helper no longer automatically attaches the previous case’s sheet. The interpretation assistant receives separate counts for responses and cards.
 
 [Web app](https://exner.app) · AI assistant subscription · Monthly **US$3.99** · Annual **US$35.88**
 
-[Release notes](./v3-web/releases/v3.0.1/README.en.md) · [Model evaluation at launch](./v3-web/benchmarks/2026-09-24/) · [Version history](./CHANGELOG.en.md) · [Licenses](./LICENSES.md)
+[Release notes](./v3-web/releases/v3.0.2/README.en.md) · [AI evaluation and limitations](./v3-web/benchmarks/2026-12-24/evidence.md) · [Version history](./CHANGELOG.en.md) · [Licenses](./LICENSES.md)
