@@ -26,4 +26,4 @@ En las mismas condiciones, GPT-6.1 Terra y GPT-6.3 Astra cumplieron los criterio
 
 La comparación se centró en errores específicos. Incluimos preguntas similares a las que usamos al revisar los asistentes. Utilizamos algunos modelos tanto para generar respuestas como para evaluarlas. La exactitud de estas respuestas no ha sido verificada por especialistas en psicología clínica. Corresponde al examinador contrastar los códigos y las explicaciones con el material original y tomar la decisión final.
 
-[Abrir la aplicación web](https://exner.app) · [Registro del modelo y de la evaluación](../../benchmarks/2026-12-24/evidence.md) · [Historial completo de versiones](../../../CHANGELOG.es.md)
+[Abrir la aplicación web](https://exner.app) · [Registro del modelo y de la evaluación](../../benchmarks/2026-12-24/README.es.md) · [Historial completo de versiones](../../../CHANGELOG.es.md)

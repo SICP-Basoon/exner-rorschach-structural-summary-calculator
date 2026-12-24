@@ -17,4 +17,4 @@ La calculadora del Sumario Estructural y los documentos de referencia son gratui
 
 [Aplicación web](https://exner.app) · Suscripción a los asistentes de IA · Mensual **US$3.99** · Anual **US$35.88**
 
-[Notas de la versión](./v3-web/releases/v3.0.2/README.es.md) · [Evaluación de la IA y sus limitaciones](./v3-web/benchmarks/2026-12-24/evidence.md) · [Historial de versiones](./CHANGELOG.es.md) · [Licencias](./LICENSES.md)
+[Notas de la versión](./v3-web/releases/v3.0.2/README.es.md) · [Evaluación de la IA y sus limitaciones](./v3-web/benchmarks/2026-12-24/README.es.md) · [Historial de versiones](./CHANGELOG.es.md) · [Licencias](./LICENSES.md)

@@ -17,4 +17,4 @@ Exnerは、ロールシャッハ包括システムの符号化と構造一覧表
 
 [ウェブアプリ](https://exner.app) · AIアシスタントのサブスクリプション · 月額 **US$3.99** · 年額 **US$35.88**
 
-[リリースノート](./v3-web/releases/v3.0.2/README.ja.md) · [AIの評価結果と限界](./v3-web/benchmarks/2026-12-24/evidence.md) · [更新履歴](./CHANGELOG.ja.md) · [ライセンス](./LICENSES.md)
+[リリースノート](./v3-web/releases/v3.0.2/README.ja.md) · [AIの評価結果と限界](./v3-web/benchmarks/2026-12-24/README.ja.md) · [更新履歴](./CHANGELOG.ja.md) · [ライセンス](./LICENSES.md)

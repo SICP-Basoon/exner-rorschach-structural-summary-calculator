@@ -17,4 +17,4 @@ You can use the Structural Summary calculator and read the reference documents f
 
 [Web app](https://exner.app) · AI assistant subscription · Monthly **US$3.99** · Annual **US$35.88**
 
-[Release notes](./v3-web/releases/v3.0.2/README.en.md) · [AI evaluation and limitations](./v3-web/benchmarks/2026-12-24/evidence.md) · [Version history](./CHANGELOG.en.md) · [Licenses](./LICENSES.md)
+[Release notes](./v3-web/releases/v3.0.2/README.en.md) · [AI evaluation and limitations](./v3-web/benchmarks/2026-12-24/README.en.md) · [Version history](./CHANGELOG.en.md) · [Licenses](./LICENSES.md)

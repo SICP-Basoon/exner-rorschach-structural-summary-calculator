@@ -17,4 +17,4 @@ Exner는 로샤 종합체계의 부호화와 구조요약 검토를 돕는 도�
 
 [웹앱](https://exner.app) · AI 도우미 구독 · 월 **US$3.99** · 연 **US$35.88**
 
-[릴리즈 노트](./v3-web/releases/v3.0.2/README.md) · [AI 평가 결과와 한계](./v3-web/benchmarks/2026-12-24/evidence.md) · [전체 버전 기록](./CHANGELOG.md) · [라이선스](./LICENSES.md)
+[릴리즈 노트](./v3-web/releases/v3.0.2/README.md) · [AI 평가 결과와 한계](./v3-web/benchmarks/2026-12-24/README.md) · [전체 버전 기록](./CHANGELOG.md) · [라이선스](./LICENSES.md)

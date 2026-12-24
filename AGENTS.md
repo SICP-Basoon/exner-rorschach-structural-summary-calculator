@@ -25,7 +25,7 @@ These instructions apply to the public showcase repository.
 - Use `docs/localization/clinical-terminology.json` and verify uncertain wording against `docs/localization/TERMINOLOGY_SOURCES.md` plus independent authoritative research.
 - Add every managed group to `docs/localization/manifest.json`. Keep new or changed groups in `draft` until factual parity and independent target-language review are complete.
 - Run `scripts/verify-public-document-locales.ps1 -AllowDraft` while editing. Publication requires the strict command without `-AllowDraft` to pass.
-- A request-level technical evidence ledger may remain in one language when its findings are summarized and linked from the five reader-facing release notes; do not disguise such a ledger as a translated reader-facing report.
+- Publish full reader-facing experiment reports in all five languages, including methods, results, failure cases, costs and limits. Link each localized release note to its matching report and check the language links in the release and its download. Shared machine-readable data (CSV and JSON), code identifiers and raw request logs may retain their original schema.
 - Do not commit, push, open a pull request, publish a release, or deploy unless the user explicitly requests it.
 
 ## Versioned Rights

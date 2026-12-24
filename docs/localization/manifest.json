@@ -46,7 +46,7 @@
                            {
                                "id":  "root-readme",
                                "canonical":  "README.md",
-                               "canonicalSha256":  "5f9fdcc2a8769251f8ef8daeb1715ae1f41e0865855cc0dbd61623c4c7452ffc",
+                               "canonicalSha256":  "a9c50244e229f63a0f86ac8da77e926ab43550b8ad8921f6991cb0be6e24e265",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "README.en.md",
@@ -58,7 +58,7 @@
                            {
                                "id":  "root-changelog",
                                "canonical":  "CHANGELOG.md",
-                               "canonicalSha256":  "847ea731bee5fc699a98f408134c4c66b855ace3b3698e3eac36378fc32a0071",
+                               "canonicalSha256":  "0dc495a0a514d8aa893d1a4a4ab541ee3bf6c4e147615951ceb1478263208e03",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "CHANGELOG.en.md",
@@ -262,13 +262,25 @@
                            {
                                "id":  "v3.0.2-release-note",
                                "canonical":  "v3-web/releases/v3.0.2/README.md",
-                               "canonicalSha256":  "4ce4b54788f13e73e020ccf394c0c9e563d66fc7032b8138a1d51dd3c6ab932b",
+                               "canonicalSha256":  "913769ebfc0589c5f8a56d0a38740e6e192fc241e4b48c2a273db45141232058",
                                "reviewStatus":  "reviewed",
                                "translations":  {
                                                     "en":  "v3-web/releases/v3.0.2/README.en.md",
                                                     "ja":  "v3-web/releases/v3.0.2/README.ja.md",
                                                     "es":  "v3-web/releases/v3.0.2/README.es.md",
                                                     "pt-BR":  "v3-web/releases/v3.0.2/README.pt-BR.md"
+                                                }
+                           },
+                           {
+                               "id":  "v3.0.2-assistant-evaluation",
+                               "canonical":  "v3-web/benchmarks/2026-12-24/README.md",
+                               "canonicalSha256":  "2d69f5f7fc2f61d5e771716d60b824713505a4bef2b7c3399c0ab550712cf5c8",
+                               "reviewStatus":  "reviewed",
+                               "translations":  {
+                                                    "en":  "v3-web/benchmarks/2026-12-24/README.en.md",
+                                                    "ja":  "v3-web/benchmarks/2026-12-24/README.ja.md",
+                                                    "es":  "v3-web/benchmarks/2026-12-24/README.es.md",
+                                                    "pt-BR":  "v3-web/benchmarks/2026-12-24/README.pt-BR.md"
                                                 }
                            }
                        ],
