@@ -1,0 +1,46 @@
+date_kst,activity,provider,scope,basis,usd
+2026-09-13,Two assistants - pilot,OpenAI,v3,usage,0.066779
+2026-09-14,Follow-up including summaries,OpenAI,v3,usage,0.545271
+2026-09-14/15,Interrupted generation reconciled with provider export including embedding,OpenAI,v3,usage,0.014599
+2026-09-15,Recorded demonstration - one generation and retrieval,OpenAI,v3,usage,0.013617
+2026-09-15,GPT-5.6 Terra - 26 cases and 32 calls,OpenAI,v3,usage,0.396630
+2026-09-15,Three browser paths - 2 completed generations and 3 embeddings,OpenAI,v3,usage,0.041697
+2026-09-16,Cancellation retest - embedding only,OpenAI,v3,usage,0.000007
+2026-09-16,Chat UI retest - completed generation and embedding,OpenAI,v3,usage,0.026371
+2026-09-17,Coding UI stop test - embedding only,OpenAI,v3,usage,0.000010
+2026-09-23,gpt-5.6-terra - 290 calls,OpenAI,v3,usage,3.553828
+2026-09-23,gpt-6-sol - 290 calls,OpenAI,v3,usage,2.304015
+2026-09-23,gpt-6-luna - 290 calls,OpenAI,v3,usage,0.130514
+2026-09-23,Separate movement code M comparison,OpenAI,v3,usage,0.135558
+2026-09-23,Hybrid pilot - GPT calls,OpenAI,v3,usage,0.351681125
+2026-09-23,Low reasoning - 40 more GPT calls with saved Jev decisions,OpenAI,v3,usage,0.337948125
+2026-09-23,Hybrid holdout - GPT calls,OpenAI,v3,usage,0.529538660
+2026-09-24,Luna qualification - 26 run groups,OpenAI,v3,usage,2.369002
+2026-09-24,Direct provider check,OpenAI,v3,usage,0.000015
+2026-09-24,Isolated product path,OpenAI,v3,usage,0.001759
+2026-09-24,Development service - first set,OpenAI,v3,usage,0.002556
+2026-09-24,Development service - second set,OpenAI,v3,usage,0.013081
+2026-09-24,Production service check,OpenAI,v3,usage,0.002735
+2026-09-24,Production domain check,OpenAI,v3,usage,0.000892
+2026-10-27/28,Decisions and GPT-6.1 Terra comparisons,OpenAI,v3,usage,0.221646160
+2026-10-27/28,Standalone GPT-6.1 Terra vs GPT-6 Luna,OpenAI,v3,usage,0.213580600
+2026-10-27/28,GPT-6 Luna optimization - 143 closed runs,OpenAI,v3,usage,2.501113245
+2026-10-28,Interrupted run - 16 generations and 5 Decisions and 5 embeddings,OpenAI,v3,usage,0.019569535
+2026-10-28,Decisions usage probe - 413 input tokens,OpenAI,v3,usage,0.000041300
+2026-11-04,Direct GPT-6 Luna connection check - 11 input and 5 output tokens,OpenAI,v3,usage,0.000003600
+2026-12-23/24,Study 1. Initial settings and evidence,OpenAI,v3,usage,7.196799
+2026-12-23/24,Study 2. Expanded search and routing,OpenAI,v3,usage,172.116932
+2026-12-23/24,Study 3. First app comparison,OpenAI,v3,usage,0.576056
+2026-12-23/24,Study 4. Expanded app comparison,OpenAI,v3,usage,4.805462
+2026-12-23/24,"Study 5. Search, routing and calculations",OpenAI,v3,usage,116.486802
+2026-12-23/24,Study 6. Row checks and new question types,OpenAI,v3,usage,28.309628
+2026-12-23/24,Study 7. Input fidelity and model comparisons,OpenAI,v3,usage,38.913292
+2026-12-24,Post-release verification - coding_assist,OpenAI,v3,usage,0.000939
+2026-12-24,Post-release verification - interpretation,OpenAI,v3,usage,0.001454
+2026-10-27,Earlier two-assistant experiments - 28 runs,OpenAI,exploratory,usage,1.395313520
+2026-10-27,Earlier Decisions screening - 42 tests,OpenAI,excluded,upper_estimate,0.001441300
+2026-09-24,Seven embeddings - 264 tokens,OpenAI,excluded,retrospective_estimate,0.000039
+2026-10-27,Out-of-scope prototype - 21 calls and 4738 input tokens,OpenAI,excluded,separate_estimate,0.0004738
+2026-09-23,Promotional gateway - recorded billing,Jev,excluded,gateway_reported,0
+2026-09-24,Claude CLI - 26-run inventory,Anthropic,excluded,list_only,117.300407
+2026-12-23/24,Claude Fable 5.2 - 19 evaluations and reviews through release text review,Anthropic,excluded,list_only,35.1870718

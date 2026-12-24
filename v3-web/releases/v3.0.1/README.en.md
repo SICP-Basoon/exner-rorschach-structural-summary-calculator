@@ -8,8 +8,6 @@ When you select several responses on your phone, you can choose which row the co
 
 ## Subscriptions and the free trial
 
-The annual subscription price has fallen from US$42.99 to **US$35.88**, equivalent to US$2.99 per month. The monthly subscription remains US$3.99.
-
 If you delete your Exner account and sign up again with the same Google account, you can use whatever remained of your free trial allowance for the coding helper. Signing up again does not restore a paid subscription or its monthly allowance.
 
 ## Navigation and sign-in
