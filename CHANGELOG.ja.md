@@ -6,8 +6,11 @@
 
 ## [v3] 有料ウェブアプリのリリース記録
 
+[修正内容のプレビュー · v3.0.2](./v3-web/releases/v3.0.2/README.ja.md) — 2026-12-24 · 未適用。
+
 | 日付 | バージョン | 種別 | リリースノート | サービス |
 | --- | --- | --- | --- | --- |
+| 2026-09-27 | v3.0.1 | バグ修正 | [リリースノート](./v3-web/releases/v3.0.1/README.ja.md) | [exner.app](https://exner.app) |
 | 2026-09-24 | v3.0.0 | メジャーリリース | [リリースノート](./v3-web/releases/v3.0.0/README.ja.md) · [モデル比較](./v3-web/benchmarks/2026-09-23/) · [公開設定の検証](./v3-web/benchmarks/2026-09-24/) | [exner.app](https://exner.app) |
 
 ## [v2] バージョン2のリリース履歴

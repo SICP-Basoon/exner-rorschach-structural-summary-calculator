@@ -6,8 +6,11 @@ This document lists the public releases of `exner-rorschach-structural-summary-c
 
 ## [v3] Paid web app releases
 
+[Preview of fixes · v3.0.2](./v3-web/releases/v3.0.2/README.en.md) — 2026-12-24 · Not yet live.
+
 | Date | Version | Type | Release note | Service |
 | --- | --- | --- | --- | --- |
+| 2026-09-27 | v3.0.1 | bug-fix release | [Release notes](./v3-web/releases/v3.0.1/README.en.md) | [exner.app](https://exner.app) |
 | 2026-09-24 | v3.0.0 | major release | [release notes](./v3-web/releases/v3.0.0/README.en.md) · [model comparison](./v3-web/benchmarks/2026-09-23/) · [release-configuration evidence](./v3-web/benchmarks/2026-09-24/) | [exner.app](https://exner.app) |
 
 ## [v2] Version 2 release history
